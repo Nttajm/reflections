@@ -186,6 +186,21 @@ Reflections with Malikka \u2014 Where Healing Meets Transformation.`,
         date: 'Sep 2026',
         spotifyUrl: 'https://open.spotify.com/episode/6s91f1XbtcH2Dgvb35GtvY'
     },
+    {
+        number: '11',
+        title: 'Reflections at the Threshold: We Cannot Return to Who We Were',
+        description: `After a season of confronting wounds, removing masks, releasing shame, and rediscovering our voices, we have arrived at the threshold between who we were and who God is calling us to become.
+
+In Episode 11, we pause near the close of Season One to recognize how far God has brought us. We honor who we had to become in order to survive\u2014without allowing survival to continue leading our future.
+
+This reflection is for anyone who knows they have changed but still feels uncertain about what comes next. Together, we explore the grief of outgrowing familiar patterns, the courage required to live what God has revealed, and the truth that we do not have to be completely healed before taking our next faithful step.
+
+The threshold is where reflection becomes movement. We cannot return to who we were, but by God\u2019s grace, we are ready to keep becoming.
+
+Where Healing Meets Transformation.`,
+        date: 'Dec 2026',
+        spotifyUrl: 'https://open.spotify.com/episode/11KppcHFRYOrwjr8kW3TNn'
+    },
 ];
 
 function renderEpisodes() {
